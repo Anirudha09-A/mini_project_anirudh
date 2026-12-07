@@ -1,0 +1,9 @@
+@"
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+*.tfvars.json
+.terraform.tfstate.lock.info
+"@ | Out-File -Encoding utf8 .gitignore
